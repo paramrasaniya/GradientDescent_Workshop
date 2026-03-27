@@ -1,0 +1,53 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+myenv/
+torchenv/
+gdworkshop/
+
+# Conda
+.conda/
+conda-meta/
+
+# Environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Model / temp outputs
+*.pt
+*.pth
+*.h5
+*.keras
+*.ckpt
+checkpoints/
+runs/
+
+# Notebook outputs generated during experiments
+*.tmp
